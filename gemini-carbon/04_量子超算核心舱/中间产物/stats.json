@@ -1,0 +1,82 @@
+{
+  "scene_title": "04_量子超算核心舱",
+  "blender_version": "4.5.9 LTS",
+  "timestamp": "2026-12-29 21:19:06",
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": [
+    3840,
+    2160
+  ],
+  "samples": 288,
+  "adaptive_threshold": 0.009999999776482582,
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "geometry_stats": {
+    "effective_faces": 927740,
+    "effective_triangles": 2826472,
+    "effective_vertices": 1448622,
+    "mesh_instances": 1075,
+    "unique_mesh_objects": 1075,
+    "unique_faces": 927740,
+    "lights": 22,
+    "cameras": 3
+  },
+  "renders": {
+    "量子超算核心舱_全景_4K": {
+      "file": "量子超算核心舱_全景_4K.png",
+      "seconds": 191.9,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.3908,
+      "p05_srgb_lum": 0.0,
+      "p95_srgb_lum": 0.94,
+      "clipped_white_pct": 0.65,
+      "crushed_black_pct": 7.7,
+      "edge_sharpness": 9.346
+    },
+    "量子超算核心舱_特写01_黄金稀释制冷芯_4K": {
+      "file": "量子超算核心舱_特写01_黄金稀释制冷芯_4K.png",
+      "seconds": 206.9,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.6174,
+      "p05_srgb_lum": 0.1223,
+      "p95_srgb_lum": 0.9487,
+      "clipped_white_pct": 1.79,
+      "crushed_black_pct": 1.55,
+      "edge_sharpness": 5.772
+    },
+    "量子超算核心舱_特写02_环形算力矩阵_4K": {
+      "file": "量子超算核心舱_特写02_环形算力矩阵_4K.png",
+      "seconds": 201.3,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.4191,
+      "p05_srgb_lum": 0.0244,
+      "p95_srgb_lum": 0.931,
+      "clipped_white_pct": 0.51,
+      "crushed_black_pct": 4.15,
+      "edge_sharpness": 7.79
+    }
+  },
+  "cleanroom_zero_haze": true,
+  "cryo_stages": [
+    "300K",
+    "50K",
+    "4K",
+    "Still_800mK",
+    "ColdPlate_100mK",
+    "Mixing_15mK",
+    "Sapphire_QPU"
+  ],
+  "server_racks_count": 90,
+  "optical_interferometer_benches": 4,
+  "robotic_arms": 3
+}
