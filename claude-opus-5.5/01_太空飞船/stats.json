@@ -1,0 +1,39 @@
+{
+  "model_faces": 857162,
+  "model_triangles": 1635204,
+  "model_vertices": 826175,
+  "mesh_objects": 65,
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "samples": 256,
+  "adaptive_sampling": false,
+  "denoiser": "OPENIMAGEDENOISE",
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "render_seconds": {
+    "preview": 84.8,
+    "detail_01": 93.7,
+    "detail_02": 85.1
+  },
+  "dof": {
+    "preview": {
+      "fstop": 2.8,
+      "lens_mm": 35.0
+    },
+    "detail_01": {
+      "fstop": 2.0,
+      "lens_mm": 70.0
+    },
+    "detail_02": {
+      "fstop": 2.0,
+      "lens_mm": 85.0
+    }
+  },
+  "blender": "4.5.9 LTS",
+  "date": "2026-12-01 14:08",
+  "glb_faces": 290806
+}
