@@ -1,0 +1,138 @@
+{
+  "model_faces": 1250022,
+  "model_triangles": 1673068,
+  "model_vertices": 849638,
+  "mesh_objects": 43,
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "samples": 256,
+  "adaptive_sampling": false,
+  "denoiser": "OPENIMAGEDENOISE",
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "render_seconds": {
+    "preview": 713.2,
+    "detail_01": 539.5,
+    "detail_02": 303.8
+  },
+  "dof": {
+    "preview": {
+      "fstop": 1.4,
+      "lens_mm": 40.0
+    },
+    "detail_01": {
+      "fstop": 1.4,
+      "lens_mm": 35.0
+    },
+    "detail_02": {
+      "fstop": 1.4,
+      "lens_mm": 70.0
+    }
+  },
+  "blender": "4.5.9 LTS",
+  "date": "2026-12-01 20:02",
+  "scene_objects": {
+    "meshes": 46,
+    "lights": 9,
+    "volumes": [
+      "VOL_Atmosphere",
+      "VOL_CinderHaze",
+      "VOL_DustCloud"
+    ],
+    "foreground": [
+      "FG_DustMotes",
+      "FG_Rock_01",
+      "FG_Rock_02",
+      "FG_Rock_03",
+      "FG_Rock_04",
+      "FG_Rock_05",
+      "FG_Rock_06",
+      "FG_Rock_07",
+      "FG_Rock_08",
+      "FG_Rock_09",
+      "FG_Rock_10",
+      "FG_Rock_11",
+      "FG_Rock_12",
+      "FG_Rock_13",
+      "FG_Rock_Caster_1",
+      "FG_Rock_Caster_2",
+      "FG_Rock_Caster_3"
+    ],
+    "midground": [
+      "Moon_Cinder",
+      "Moon_Rime",
+      "Moon_Talus",
+      "Probe_Boom_Magnetometer",
+      "Probe_Bus",
+      "Probe_Dish",
+      "Probe_InstrumentDeck",
+      "Probe_NavLamp_Port",
+      "Probe_NavLamp_Stbd",
+      "Probe_NavLamp_Strobe",
+      "Probe_SolarWing_Port",
+      "Probe_SolarWing_Stbd"
+    ],
+    "background": [
+      "BG_CompanionStar",
+      "BG_FarMoon_Ash",
+      "BG_IceDwarf",
+      "GasGiant_Oruvane",
+      "Ring_A_Outer",
+      "Ring_B_Bright",
+      "Ring_C_Dusky",
+      "Ring_Chunk_Hero_01",
+      "Ring_Chunk_Hero_02",
+      "Ring_Chunk_Hero_03",
+      "Ring_Chunk_Hero_04",
+      "Ring_Chunk_Hero_05",
+      "Ring_Chunk_Hero_06",
+      "Ring_D_Faint",
+      "Ring_Debris_Coarse",
+      "Ring_Debris_Fine",
+      "Ring_F_Thread"
+    ]
+  },
+  "lighting": {
+    "key": "Key_Sun 平行光 4.6 暖白 (1.0,0.94,0.86)，角径 0.53°，方向与程序化 HDRI 太阳一致（preview 画面左侧略后上方）",
+    "rim": [
+      "Rim_Companion 平行光 1.6 冷蓝 (0.6,0.74,1.0)，来自 preview 右上角可见的蓝白伴星方向；灯光联动只照亮前/中景、环颗粒与英雄冰岩",
+      "Rim_PlanetLimbGlow 平行光 1.4 冷蓝（角径 12°），模拟行星大气光环照亮本影中的火山卫星边缘；灯光联动只照亮 Moon_Cinder"
+    ],
+    "fill": "Fill_PlanetShine 平行光 0.45 暖橙行星反照光（角径 20°），灯光联动排除行星/环与处于本影中的火山卫星",
+    "accents": [
+      "Accent_Lava_A 点光源 45.0 W",
+      "Accent_Lava_B 点光源 45.0 W",
+      "Accent_Probe_NavPort 点光源 6.0 W",
+      "Accent_Probe_NavStbd 点光源 6.0 W",
+      "Accent_Probe_NavStrobe 点光源 10.0 W",
+      "自发光：熔岩裂隙/熔岩湖、导航灯罩、伴星 BG_CompanionStar、HDRI 伴星光晕"
+    ]
+  },
+  "atmosphere": {
+    "planet": "VOL_Atmosphere 有界薄球壳（外 r=108 法线朝外 + 内 r=99.5 法线朝内），Principled Volume，密度 0.07·exp(-(r-100)/1.6) 并在外缘淡出，散射色偏蓝、各向异性 0.72（逆光边缘光环），叠加行星材质的向阳侧菲涅尔边缘光",
+    "moon": "VOL_CinderHaze 火山卫星 SO2 薄雾壳（r 6.9–7.7，标高 0.2，暖色）",
+    "dust": "VOL_DustCloud 与 preview 相机对齐的有界长方体（100×92×70），低频噪声团簇密度（基值 0.003，两个高斯尘埃团），画外 3 块 FG_Rock_Caster 遮挡阳光，在尘埃团中形成光柱/阴影柱",
+    "particles": "几何节点实例化：FG_DustMotes 900 粒尘埃微粒；Ring_Debris_Fine 3600 + Ring_Debris_Coarse 90 块环冰岩（属性驱动旋转/非均匀缩放 + 按块噪声位移，Realize 后可导出）",
+    "world": "未使用世界体积；volume_step_rate=1.5（材质级 0.02–0.15）、max_steps 400、volume_bounces 1"
+  },
+  "procedural_textures": [
+    "行星：Vector Rotate 螺旋扭曲风暴眼 + 6 个小涡旋、拉伸 fBm 湍流纬向带（22 色阶 ramp）、经向色调噪声、极区斑驳、Layer Weight 菲涅尔",
+    "环：1D 多频噪声细环 + 缝隙 + 团块噪声 + 白噪声颗粒闪烁，透明/半透射混合",
+    "冰卫星：三尺度扭曲 Voronoi 裂纹网 + 沉积晕 + 凹凸",
+    "火山卫星：硫磺色阶 fBm、Voronoi 火山口、二次扰动 Voronoi 边缘熔岩裂隙自发光",
+    "岩石：spacekit rock（色差/AO 污渍/金属颗粒/凹凸）+ 冰岩（尘土混合/冰晶闪点/微裂纹）",
+    "探测器：SK_HullPBR 面板接缝/磨损/划痕、MLI 褶皱箔、太阳电池片网格",
+    "HDRI：星点/银河带/星云/太阳 + 伴星光晕",
+    "体积：指数衰减大气、噪声尘埃"
+  ],
+  "cameras": {
+    "preview": "40mm f/1.4 对焦探测器（44 单位）：前景碎石虚化 + 中景冰卫星/碎石卫星/探测器 + 背景行星与环、远处小天体、伴星",
+    "detail_01": "35mm f/1.4 位于 A 环内距环面 1.2，掠射环平面：近处冰岩颗粒（对焦 2.7 单位处英雄碎块）+ 后方向阳行星",
+    "detail_02": "70mm f/1.4 夜侧：火山卫星边缘（熔岩辉光、大气光环勾边）+ 背后被太阳逆光照亮的行星大气光环与背光环"
+  },
+  "glb_faces": 399902
+}
