@@ -1,0 +1,71 @@
+{
+  "scene_title": "03_丹枫溪谷飞瀑",
+  "blender_version": "4.5.9 LTS",
+  "timestamp": "2026-12-29 21:03:59",
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": [
+    3840,
+    2160
+  ],
+  "samples": 256,
+  "adaptive_threshold": 0.012000000104308128,
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "geometry_stats": {
+    "effective_faces": 3631619,
+    "effective_triangles": 6105786,
+    "effective_vertices": 4123829,
+    "mesh_instances": 4783,
+    "unique_mesh_objects": 4783,
+    "unique_faces": 3631619,
+    "lights": 5,
+    "cameras": 3
+  },
+  "renders": {
+    "丹枫溪谷飞瀑_全景_4K": {
+      "file": "丹枫溪谷飞瀑_全景_4K.png",
+      "seconds": 179.0,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.6352,
+      "p05_srgb_lum": 0.343,
+      "p95_srgb_lum": 0.9397,
+      "clipped_white_pct": 0.03,
+      "crushed_black_pct": 0.07,
+      "edge_sharpness": 5.503
+    },
+    "丹枫溪谷飞瀑_特写01_飞檐古亭_4K": {
+      "file": "丹枫溪谷飞瀑_特写01_飞檐古亭_4K.png",
+      "seconds": 180.0,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.5951,
+      "p05_srgb_lum": 0.2056,
+      "p95_srgb_lum": 0.9617,
+      "clipped_white_pct": 0.19,
+      "crushed_black_pct": 0.18,
+      "edge_sharpness": 5.602
+    },
+    "丹枫溪谷飞瀑_特写02_叠水红叶_4K": {
+      "file": "丹枫溪谷飞瀑_特写02_叠水红叶_4K.png",
+      "seconds": 328.8,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.5778,
+      "p05_srgb_lum": 0.2927,
+      "p95_srgb_lum": 0.8585,
+      "clipped_white_pct": 0.0,
+      "crushed_black_pct": 0.04,
+      "edge_sharpness": 2.902
+    }
+  },
+  "theme": "深秋红叶峡谷·柱状玄武岩苔藓悬崖·三级叠水飞瀑碧潭·悬崖六角重檐古亭与山间石阶",
+  "mist_min_camera_distance_m": 12.8
+}
