@@ -1,0 +1,72 @@
+{
+  "scene_title": "05_深空星环船坞",
+  "blender_version": "4.5.9 LTS",
+  "timestamp": "2026-12-29 21:44:02",
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": [
+    3840,
+    2160
+  ],
+  "samples": 256,
+  "adaptive_threshold": 0.012000000104308128,
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "geometry_stats": {
+    "effective_faces": 1420208,
+    "effective_triangles": 2994328,
+    "effective_vertices": 1570090,
+    "mesh_instances": 868,
+    "unique_mesh_objects": 868,
+    "unique_faces": 1420208,
+    "lights": 11,
+    "cameras": 3
+  },
+  "renders": {
+    "深空星环船坞_全景_4K": {
+      "file": "深空星环船坞_全景_4K.png",
+      "seconds": 129.8,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.2467,
+      "p05_srgb_lum": 0.0,
+      "p95_srgb_lum": 0.8399,
+      "clipped_white_pct": 0.05,
+      "crushed_black_pct": 38.73,
+      "edge_sharpness": 8.183
+    },
+    "深空星环船坞_特写01_巡洋舰舰桥与机械臂_4K": {
+      "file": "深空星环船坞_特写01_巡洋舰舰桥与机械臂_4K.png",
+      "seconds": 207.5,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.375,
+      "p05_srgb_lum": 0.0,
+      "p95_srgb_lum": 0.8444,
+      "clipped_white_pct": 0.34,
+      "crushed_black_pct": 22.2,
+      "edge_sharpness": 5.877
+    },
+    "深空星环船坞_特写02_聚变推进阵列_4K": {
+      "file": "深空星环船坞_特写02_聚变推进阵列_4K.png",
+      "seconds": 208.6,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.3858,
+      "p05_srgb_lum": 0.0,
+      "p95_srgb_lum": 0.7938,
+      "clipped_white_pct": 0.5,
+      "crushed_black_pct": 12.63,
+      "edge_sharpness": 6.865
+    }
+  },
+  "hero_ship": "CNS-09 Kunlun (昆仑号重型聚变深空巡洋舰, 150m)",
+  "drydock": "Octagonal Portal & Open-Starboard C-Frame Gantry + 196m Orbital Centrifuge Star-Ring",
+  "vacuum_zero_fog": true
+}
