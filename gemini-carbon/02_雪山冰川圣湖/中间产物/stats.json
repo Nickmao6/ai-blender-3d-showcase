@@ -1,0 +1,75 @@
+{
+  "scene_title": "02_雪山冰川圣湖",
+  "blender_version": "4.5.9 LTS",
+  "timestamp": "2026-12-29 21:26:11",
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": [
+    3840,
+    2160
+  ],
+  "samples": 256,
+  "adaptive_threshold": 0.012000000104308128,
+  "view_transform": "AgX",
+  "look": "AgX - Punchy",
+  "geometry_stats": {
+    "effective_faces": 4989838,
+    "effective_triangles": 10556000,
+    "effective_vertices": 6493110,
+    "mesh_instances": 1481,
+    "unique_mesh_objects": 1481,
+    "unique_faces": 4989838,
+    "lights": 4,
+    "cameras": 3
+  },
+  "renders": {
+    "雪山冰川圣湖_全景_4K": {
+      "file": "雪山冰川圣湖_全景_4K.png",
+      "seconds": 148.2,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.4988,
+      "p05_srgb_lum": 0.1124,
+      "p95_srgb_lum": 0.7694,
+      "clipped_white_pct": 0.0,
+      "crushed_black_pct": 0.56,
+      "edge_sharpness": 5.48
+    },
+    "雪山冰川圣湖_特写01_木屋栈桥_4K": {
+      "file": "雪山冰川圣湖_特写01_木屋栈桥_4K.png",
+      "seconds": 163.2,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.4964,
+      "p05_srgb_lum": 0.1488,
+      "p95_srgb_lum": 0.8058,
+      "clipped_white_pct": 0.07,
+      "crushed_black_pct": 0.31,
+      "edge_sharpness": 5.447
+    },
+    "雪山冰川圣湖_特写02_日照金山_4K": {
+      "file": "雪山冰川圣湖_特写02_日照金山_4K.png",
+      "seconds": 126.3,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.5199,
+      "p05_srgb_lum": 0.1086,
+      "p95_srgb_lum": 0.7768,
+      "clipped_white_pct": 0.0,
+      "crushed_black_pct": 0.68,
+      "edge_sharpness": 4.85
+    }
+  },
+  "ecosystem_counts": {
+    "spruce_instances": 850,
+    "boulder_instances": 240,
+    "underwater_cobble_instances": 320,
+    "ice_instances": 54
+  }
+}
