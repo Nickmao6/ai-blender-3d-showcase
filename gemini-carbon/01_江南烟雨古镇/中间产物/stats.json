@@ -1,0 +1,70 @@
+{
+  "scene_title": "01_江南烟雨古镇",
+  "blender_version": "4.5.9 LTS",
+  "timestamp": "2026-12-29 21:28:35",
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": [
+    3840,
+    2160
+  ],
+  "samples": 256,
+  "adaptive_threshold": 0.012000000104308128,
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "geometry_stats": {
+    "effective_faces": 3574100,
+    "effective_triangles": 7144590,
+    "effective_vertices": 3865128,
+    "mesh_instances": 3419,
+    "unique_mesh_objects": 3419,
+    "unique_faces": 3574100,
+    "lights": 34,
+    "cameras": 3
+  },
+  "renders": {
+    "江南烟雨古镇_全景_4K": {
+      "file": "江南烟雨古镇_全景_4K.png",
+      "seconds": 128.4,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.4637,
+      "p05_srgb_lum": 0.1189,
+      "p95_srgb_lum": 0.9092,
+      "clipped_white_pct": 0.02,
+      "crushed_black_pct": 0.82,
+      "edge_sharpness": 3.516
+    },
+    "江南烟雨古镇_特写01_石桥乌篷_4K": {
+      "file": "江南烟雨古镇_特写01_石桥乌篷_4K.png",
+      "seconds": 134.4,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.43,
+      "p05_srgb_lum": 0.1068,
+      "p95_srgb_lum": 0.9013,
+      "clipped_white_pct": 0.0,
+      "crushed_black_pct": 1.06,
+      "edge_sharpness": 2.597
+    },
+    "江南烟雨古镇_特写02_临水楼阁_4K": {
+      "file": "江南烟雨古镇_特写02_临水楼阁_4K.png",
+      "seconds": 142.6,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "mean_srgb_lum": 0.467,
+      "p05_srgb_lum": 0.1252,
+      "p95_srgb_lum": 0.8909,
+      "clipped_white_pct": 0.0,
+      "crushed_black_pct": 1.63,
+      "edge_sharpness": 3.053
+    }
+  },
+  "scene_build_seconds": 55.39
+}
